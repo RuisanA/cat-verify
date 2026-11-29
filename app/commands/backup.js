@@ -1,7 +1,7 @@
 const { Client, Intents, MessageEmbed, MessageActionRow, MessageButton, MessageAttachment } = require("discord.js");
 const client = new Client({
   partials: ["CHANNEL"],
-  intents: new Intents(32767)
+  intents: [Intents.FLAGS.GUILDS],
 });
 const axios = require('axios');
 const fs = require('fs');
