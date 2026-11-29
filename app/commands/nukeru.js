@@ -1,7 +1,7 @@
 const { Client, Intents, MessageEmbed, MessageActionRow, MessageButton } = require("discord.js");
 const client = new Client({
   partials: ["CHANNEL"],
-  intents: new Intents(32767)
+  intents: [Intents.FLAGS.GUILDS],
 });
 // 特定のユーザーのID
 const allowedUserId = "1178414826184265819"; // 例: "123456789012345678"
